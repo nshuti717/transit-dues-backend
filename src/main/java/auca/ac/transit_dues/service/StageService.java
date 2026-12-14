@@ -43,7 +43,7 @@ public class StageService {
         }
         Stage stage = found.get();
         stage.setStageNumber(newData.getStageNumber());
-        stageRepository.save(stage);
+        stage.setName(newData.getName());
         stageRepository.save(stage);
         return "Stage updated successfully";
 
