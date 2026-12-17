@@ -52,7 +52,7 @@ public class DuesTypeController {
 @PutMapping("/update/{id}")
 public ResponseEntity<?> updateDuesType(@PathVariable UUID id, @RequestBody DuesType duesType) {
     String msg = duesTypeService.updateDuesType(id, duesType);
-    if (msg.contains("successufully")) {
+    if (msg.contains("successfully")) {
         return new ResponseEntity<>(msg, HttpStatus.OK);
     }
     return new ResponseEntity<>(msg, HttpStatus.NOT_FOUND);
